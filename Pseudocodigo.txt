@@ -1,0 +1,61 @@
+algoritmo
+
+var acervoDeVacinas = [vacina1, vacina2, vacina3 ..., vacinaN]
+var vacinasTomadas = []
+
+consultar vacina
+    escreva vacinasTomadas
+
+Adicionar vacina
+    escreva("Informe o código da vacinação, a vacina tomada, quem aplicou a vacina e em que data ocorreu a vacinação, nessa ordem: ")
+    leia cogidoDaVacinacao;
+    leia novaVacina
+    leia aplicadoraDaVacina
+    leia dataDaVacina
+    adicionar cogidoDaVacinacao, novaVacina, aplicadoraDaVacina, dataDaVacina em vacinasTomadas 
+
+Remover vacina
+    escreva("Digite o código da vacinação que deverá ser removida: ")
+    leia codigoVacina
+    
+    se Procurar codigoVacina em vacinasTomadas for diferente de nulo entao
+        var indice = Procurar codigoVacina em vacinasTomadas
+        Deletar vacinasTomadas[indice]
+        deletar vacinasTomadas[indice]
+        Deletar vacinasTomadas[indice]
+        Deletar vacinasTomadas[indice]
+    fim se
+    senao
+        escreva("Código inválido.")
+    fim senao
+
+Consultar pendencias
+    var pendencias = []
+    para cada vacina em acervoDeVacinas faca
+        var tomou = falso
+        var indice = 0
+        
+        enquanto indice < tamanho(vacinasTomadas) faca
+
+            se vacinasTomadas[indice+1] for igual a vacina entao
+                tomou = verdadeiro
+            fim se
+
+            indice = indice + 4
+
+        fim enquanto
+
+        se tomou for falso entao
+            adicionar vacina em pendencias
+        fim se
+    fim para
+
+    se tamanho(pendencias) igual a zero entao
+        escreva("Nenhuma vacina pendente")
+    fim se
+    senao
+        escreva("escreva vacinas pendentes: ")
+        escreva pendencias.
+    fim senao
+
+        
