@@ -1,4 +1,4 @@
-Integrantes: Alexandre Silveira Queiroz, Allana Caren Ferreira Rodrigues, Joaquim Gomes da Silva Neto, Beatriz Araujo Faustino
+Integrantes: Alexandre Silveira Queiroz, Allana Caren Ferreira Rodrigues, Joaquim Gomes da Silva Neto, Beatriz Araujo Faustino, Gizely Sousa Matos, Isabelly Kristiny Macedo Gusmão.
 Curso: Bacharelado Interdisciplinar de Ciência e Tecnologia (BICT).
 Universidade Federal do Maranhão (UFMA).
 
